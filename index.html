@@ -37,6 +37,8 @@
             id="replaceInput"
             type="text"
             autocomplete="off"
+            placeholder="Sem vlož požadovaný text"
+            aria-placeholder="Sem vlož nový text"
           />
           <button class="btn" id="readBtn" type="button">
             Vybrať označený text
@@ -51,10 +53,7 @@
         <div class="editor">
           <!-- Spodná vrstva: rovnaký text ako v textarei, výskyty obalené v <mark>. Plní ju JS. -->
           <!-- prettier-ignore -->
-          <div class="editor__backdrop" id="backdrop" aria-hidden="true">2026-12-05 09:14:02 INFO  Ticket INC0012345 otvoril Kristián Černák
-2026-12-05 09:14:07 INFO  Priradené: Kristián Černák (helpdesk)
-2026-12-05 09:15:31 WARN  Používateľ Kristián Černák nemá oprávnenie
-2026-12-05 09:16:00 ERROR Pripojenie zlyhalo pre kristian.cernak@example.com</div>
+          <div class="editor__backdrop" id="backdrop" aria-hidden="true"></div>
 
           <!-- Horná vrstva: to, do čoho píšeš. Priehľadné pozadie, aby presvitali zvýraznenia. -->
           <textarea
@@ -62,12 +61,7 @@
             id="userInput"
             spellcheck="false"
             placeholder="Sem vlož log…"
-          >
-2026-12-05 09:14:02 INFO  Ticket INC0012345 otvoril Kristián Černák
-2026-12-05 09:14:07 INFO  Priradené: Kristián Černák (helpdesk)
-2026-12-05 09:15:31 WARN  Používateľ Kristián Černák nemá oprávnenie
-2026-12-05 09:16:00 ERROR Pripojenie zlyhalo pre kristian.cernak@example.com</textarea
-          >
+          ></textarea>
         </div>
       </main>
 
