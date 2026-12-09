@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="sk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hromadné nahrádzanie</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="app">
+      <header class="app__header">
+        <h1 class="app__title">Hromadné nahrádzanie</h1>
+        <p class="app__hint">
+          Označ text, stlač <kbd>Ctrl</kbd> + <kbd>F2</kbd> a nahraď všetky
+          výskyty.
+        </p>
+      </header>
+
+      <!-- Panel je zatiaľ viditeľný kvôli náhľadu. Pridaj mu atribút "hidden"; JS ho odstráni po Ctrl+F2. -->
+      <section class="replace-bar" id="replaceBar">
+        <div class="replace-bar__found">
+          <span class="replace-bar__label">Hľadaný text:</span>
+          <code class="replace-bar__term" id="searchedText"></code>
+          <span class="replace-bar__count"
+            >Počet výskytov: <span id="matchCount">0</span>
+          </span>
+        </div>
+
+        <div class="replace-bar__action">
+          <label class="replace-bar__label" for="replaceInput"
+            >Nahradiť za:</label
+          >
+          <input
+            class="replace-bar__input"
+            id="replaceInput"
+            type="text"
+            autocomplete="off"
+          />
+          <button class="btn btn--primary" id="replaceAllBtn" type="button">
+            Nahradiť všetko
+          </button>
+          <button class="btn" id="cancelBtn" type="button">Zrušiť</button>
+        </div>
+      </section>
+
+      <main class="app__main">
+        <div class="editor">
+          <!-- Spodná vrstva: rovnaký text ako v textarei, výskyty obalené v <mark>. Plní ju JS. -->
+          <!-- prettier-ignore -->
+          <div class="editor__backdrop" id="backdrop" aria-hidden="true">2026-12-05 09:14:02 INFO  Ticket INC0012345 otvoril Kristián Černák
+2026-12-05 09:14:07 INFO  Priradené: Kristián Černák (helpdesk)
+2026-12-05 09:15:31 WARN  Používateľ Kristián Černák nemá oprávnenie
+2026-12-05 09:16:00 ERROR Pripojenie zlyhalo pre kristian.cernak@example.com</div>
+
+          <!-- Horná vrstva: to, do čoho píšeš. Priehľadné pozadie, aby presvitali zvýraznenia. -->
+          <textarea
+            class="editor__input"
+            id="userInput"
+            spellcheck="false"
+            placeholder="Sem vlož log…"
+          >
+2026-12-05 09:14:02 INFO  Ticket INC0012345 otvoril Kristián Černák
+2026-12-05 09:14:07 INFO  Priradené: Kristián Černák (helpdesk)
+2026-12-05 09:15:31 WARN  Používateľ Kristián Černák nemá oprávnenie
+2026-12-05 09:16:00 ERROR Pripojenie zlyhalo pre kristian.cernak@example.com</textarea
+          >
+        </div>
+      </main>
+
+      <footer class="app__footer">
+        <button class="btn" id="copyBtn" type="button">Kopírovať text</button>
+        <button class="btn" id="clearBtn" type="button">Vymazať všetko</button>
+      </footer>
+    </div>
+  </body>
+</html>
