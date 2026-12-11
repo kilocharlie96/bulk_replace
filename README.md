@@ -13,7 +13,7 @@ Plain HTML, CSS and JavaScript. No build step, no dependencies.
 
 ## Usage
 
-1. 1. Open [Bulk Replace](https://kilocharlie96.github.io/bulk_replace/).
+1. Open [Bulk Replace](https://kilocharlie96.github.io/bulk_replace/).
 2. Paste your text into the editor.
 3. Select the text you want to replace (for example a name).
 4. Press **Ctrl + F2**, or click **Save chosen text**. All matches are highlighted and counted.
