@@ -70,7 +70,8 @@ body {
   font-weight: 600;
 }
 
-.app__hint {
+.app__hint,
+.app__github_link {
   margin: 0;
   color: var(--muted);
   font-size: 0.9rem;
@@ -85,6 +86,15 @@ body {
 .app__footer {
   display: flex;
   gap: 0.5rem;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: var(--muted);
+  font-size: 0.9rem;
 }
 
 kbd {
