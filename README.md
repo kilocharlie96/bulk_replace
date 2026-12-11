@@ -6,7 +6,7 @@ Plain HTML, CSS and JavaScript. No build step, no dependencies.
 
 ## Features
 
-- Select text in the editor and press **Ctrl + F2** or click **Vybrať označený text** ("Select marked text"), to find all of its occurrences
+- Select text in the editor and press **Ctrl + F2** or click **Save chosen text**, to find all of its occurrences
 - All matches are highlighted and counted
 - Replace every occurrence with one click
 - Runs entirely in your browser: the text is never sent anywhere
@@ -16,9 +16,9 @@ Plain HTML, CSS and JavaScript. No build step, no dependencies.
 1. Open `index.html` in a browser.
 2. Paste your text into the editor.
 3. Select the text you want to replace (for example a name).
-4. Press **Ctrl + F2**, or click **Vybrať označený text** ("Select marked text"). All matches are highlighted and counted.
-5. Type the new text into **Nahradiť za** ("Replace with").
-6. Click **Nahradiť všetko** ("Replace all").
+4. Press **Ctrl + F2**, or click **Save chosen text**. All matches are highlighted and counted.
+5. Type the new text into **Replace with**.
+6. Click **Replace all**.
 
 Leave the replacement field empty to simply delete all occurrences.
 
@@ -34,6 +34,7 @@ Leave the replacement field empty to simply delete all occurrences.
 index.html   page layout
 style.css    styles, including the highlight layer
 script.js    selection, counting, highlighting and replacing
+favicon.svg  browser tab icon
 ```
 
 ## How the highlighting works
