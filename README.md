@@ -6,14 +6,14 @@ Plain HTML, CSS and JavaScript. No build step, no dependencies.
 
 ## Features
 
-- Select text in the editor and press **Ctrl + F2** or click **Save chosen text**, to find all of its occurrences
+- Select text in the editor and press **Ctrl + F2** or click **Save chosen text** to find all of its occurrences
 - All matches are highlighted and counted
 - Replace every occurrence with one click
 - Runs entirely in your browser: the text is never sent anywhere
 
 ## Usage
 
-1. Open `index.html` in a browser.
+1. 1. Open [Bulk Replace](https://kilocharlie96.github.io/bulk_replace/).
 2. Paste your text into the editor.
 3. Select the text you want to replace (for example a name).
 4. Press **Ctrl + F2**, or click **Save chosen text**. All matches are highlighted and counted.
