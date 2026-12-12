@@ -36,6 +36,17 @@ body {
   font: 1rem/1.5 var(--font-ui);
 }
 
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: #194f74;
+  text-decoration-thickness: 2px;
+}
+
 [hidden] {
   display: none !important;
 }
@@ -137,6 +148,10 @@ kbd {
   border-radius: 3px;
   font-family: var(--font-mono);
   overflow-wrap: anywhere;
+}
+
+.replace-bar__term:empty {
+  display: none;
 }
 
 .replace-bar__count {

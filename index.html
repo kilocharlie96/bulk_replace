@@ -65,30 +65,31 @@
             autocomplete="off"
             placeholder="Insert new text here…"
           />
-          <button class="btn" id="readBtn" type="button">
-            Save chosen text
-          </button>
           <button class="btn btn--primary" id="replaceAllBtn" type="button">
             Replace all
           </button>
         </div>
       </section>
 
-      <main class="app__main">
-        <div class="editor">
-          <!-- Bottom layer: same text as in the textarea, matches wrapped in <mark>. Filled by JS. -->
-          <!-- prettier-ignore -->
-          <div class="editor__backdrop" id="backdrop" aria-hidden="true"></div>
+      <div class="workspace">
+        <button class="btn" id="readBtn" type="button">Save chosen text</button>
 
-          <!-- Top layer: what you type into. Transparent background so the highlights show through. -->
-          <textarea
-            class="editor__input"
-            id="userInput"
-            spellcheck="false"
-            placeholder="Paste your log here…"
-          ></textarea>
-        </div>
-      </main>
+        <main class="app__main">
+          <div class="editor">
+            <!-- Bottom layer: same text as in the textarea, matches wrapped in <mark>. Filled by JS. -->
+            <!-- prettier-ignore -->
+            <div class="editor__backdrop" id="backdrop" aria-hidden="true"></div>
+
+            <!-- Top layer: what you type into. Transparent background so the highlights show through. -->
+            <textarea
+              class="editor__input"
+              id="userInput"
+              spellcheck="false"
+              placeholder="Paste your log here…"
+            ></textarea>
+          </div>
+        </main>
+      </div>
 
       <!-- <footer class="app__footer">
         <button class="btn" id="copyBtn" type="button">Copy text</button>
