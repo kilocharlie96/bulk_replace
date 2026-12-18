@@ -142,15 +142,16 @@ kbd {
   font-size: 0.9rem;
 }
 
-.replace-bar__term {
+.replace-bar__preview {
   padding: 0.1rem 0.4rem;
   background: var(--mark);
   border-radius: 3px;
   font-family: var(--font-mono);
   overflow-wrap: anywhere;
+  white-space: pre-wrap;
 }
 
-.replace-bar__term:empty {
+.replace-bar__preview:empty {
   display: none;
 }
 
@@ -210,6 +211,24 @@ kbd {
    viditeľné len pozadie <mark>. Horná (textarea) má priehľadné pozadie.
    Obe musia mať IDENTICKÉ písmo, odsadenie a zalamovanie, inak sa
    zvýraznenie rozíde s textom. Preto je to v jednom zdieľanom pravidle. */
+.workspace {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.workspace-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.workspace-bar span > * {
+  cursor: pointer;
+}
+
 .editor {
   position: relative;
   flex: 1;

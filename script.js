@@ -5,14 +5,20 @@ const replaceInput = document.getElementById("replaceInput");
 const readBtn = document.getElementById("readBtn");
 const replaceAllBtn = document.getElementById("replaceAllBtn");
 const backdrop = document.getElementById("backdrop");
+const trimCheckbox = document.getElementById("trimWhitespaces");
 let searchText = "";
 
-function readInput() {
-  // prevent default
+function getSelectedText() {
+  const rawText = userInput.value.substring(
+    userInput.selectionStart,
+    userInput.selectionEnd,
+  );
 
-  const selectedText = userInput.value
-    .substring(userInput.selectionStart, userInput.selectionEnd)
-    .trim();
+  return trimCheckbox.checked ? rawText.trim() : rawText;
+}
+
+function readInput() {
+  const selectedText = getSelectedText();
 
   if (!selectedText) return;
 

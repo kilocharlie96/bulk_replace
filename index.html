@@ -36,7 +36,7 @@
         <p class="app__github_link">
           Quick guide and more info
           <a
-            href="https://github.com/kilocharlie96/replace_text_app"
+            href="https://github.com/kilocharlie96/bulk_replace"
             target="_blank"
             rel="noopener noreferrer"
             >here</a
@@ -48,7 +48,7 @@
       <section class="replace-bar" id="replaceBar">
         <div class="replace-bar__found">
           <span class="replace-bar__label">Searched text:</span>
-          <code class="replace-bar__term" id="searchedText"></code>
+          <code class="replace-bar__preview" id="searchedText"></code>
           <span class="replace-bar__count"
             >Number of occurrences: <span id="matchCount">0</span>
           </span>
@@ -72,7 +72,23 @@
       </section>
 
       <div class="workspace">
-        <button class="btn" id="readBtn" type="button">Save chosen text</button>
+        <div class="workspace-bar">
+          <button class="btn" id="readBtn" type="button">
+            Save chosen text
+          </button>
+
+          <span
+            title="Spaces, tabs and line breaks at the start and end of your selection are ignored"
+          >
+            <input
+              type="checkbox"
+              id="trimWhitespaces"
+              name="trimWhitespaces"
+              checked
+            />
+            <label for="trimWhitespaces">Cut surrounding spaces</label>
+          </span>
+        </div>
 
         <main class="app__main">
           <div class="editor">
